@@ -1,0 +1,26 @@
+[
+  {
+    "roll_no": "316",
+    "name": "Charan",
+    "age": 22,
+    "grade": "B"
+  },
+  {
+    "roll_no": "317",
+    "name": "Uppendra",
+    "age": 21,
+    "grade": "A"
+  },
+  {
+    "roll_no": "318",
+    "name": "Ussu Usman",
+    "age": 21,
+    "grade": "F"
+  },
+  {
+    "roll_no": "319",
+    "name": "Mallika",
+    "age": 24,
+    "grade": "B"
+  }
+]
